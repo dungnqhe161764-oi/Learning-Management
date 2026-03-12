@@ -1,0 +1,501 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Admin\\source\\repos\\PRN222_Project_G5-dev_TrinhMinhQuan\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A13D8DE4-7E61-459D-B050-94E9DAAFAA71}|PRN222_Project_G5.csproj|c:\\users\\admin\\source\\repos\\prn222_project_g5-dev_trinhminhquan\\controllers\\enrollcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A13D8DE4-7E61-459D-B050-94E9DAAFAA71}|PRN222_Project_G5.csproj|solutionrelative:controllers\\enrollcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A13D8DE4-7E61-459D-B050-94E9DAAFAA71}|PRN222_Project_G5.csproj|c:\\users\\admin\\source\\repos\\prn222_project_g5-dev_trinhminhquan\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A13D8DE4-7E61-459D-B050-94E9DAAFAA71}|PRN222_Project_G5.csproj|solutionrelative:controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A13D8DE4-7E61-459D-B050-94E9DAAFAA71}|PRN222_Project_G5.csproj|c:\\users\\admin\\source\\repos\\prn222_project_g5-dev_trinhminhquan\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A13D8DE4-7E61-459D-B050-94E9DAAFAA71}|PRN222_Project_G5.csproj|solutionrelative:controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A13D8DE4-7E61-459D-B050-94E9DAAFAA71}|PRN222_Project_G5.csproj|c:\\users\\admin\\source\\repos\\prn222_project_g5-dev_trinhminhquan\\controllers\\teachercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A13D8DE4-7E61-459D-B050-94E9DAAFAA71}|PRN222_Project_G5.csproj|solutionrelative:controllers\\teachercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A13D8DE4-7E61-459D-B050-94E9DAAFAA71}|PRN222_Project_G5.csproj|c:\\users\\admin\\source\\repos\\prn222_project_g5-dev_trinhminhquan\\views\\course\\teacher_allocation.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A13D8DE4-7E61-459D-B050-94E9DAAFAA71}|PRN222_Project_G5.csproj|solutionrelative:views\\course\\teacher_allocation.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A13D8DE4-7E61-459D-B050-94E9DAAFAA71}|PRN222_Project_G5.csproj|c:\\users\\admin\\source\\repos\\prn222_project_g5-dev_trinhminhquan\\views\\student\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A13D8DE4-7E61-459D-B050-94E9DAAFAA71}|PRN222_Project_G5.csproj|solutionrelative:views\\student\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A13D8DE4-7E61-459D-B050-94E9DAAFAA71}|PRN222_Project_G5.csproj|c:\\users\\admin\\source\\repos\\prn222_project_g5-dev_trinhminhquan\\views\\student\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A13D8DE4-7E61-459D-B050-94E9DAAFAA71}|PRN222_Project_G5.csproj|solutionrelative:views\\student\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A13D8DE4-7E61-459D-B050-94E9DAAFAA71}|PRN222_Project_G5.csproj|c:\\users\\admin\\source\\repos\\prn222_project_g5-dev_trinhminhquan\\models\\comparedateattribute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A13D8DE4-7E61-459D-B050-94E9DAAFAA71}|PRN222_Project_G5.csproj|solutionrelative:models\\comparedateattribute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A13D8DE4-7E61-459D-B050-94E9DAAFAA71}|PRN222_Project_G5.csproj|c:\\users\\admin\\source\\repos\\prn222_project_g5-dev_trinhminhquan\\models\\prn222projectg5context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A13D8DE4-7E61-459D-B050-94E9DAAFAA71}|PRN222_Project_G5.csproj|solutionrelative:models\\prn222projectg5context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A13D8DE4-7E61-459D-B050-94E9DAAFAA71}|PRN222_Project_G5.csproj|c:\\users\\admin\\source\\repos\\prn222_project_g5-dev_trinhminhquan\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A13D8DE4-7E61-459D-B050-94E9DAAFAA71}|PRN222_Project_G5.csproj|solutionrelative:models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A13D8DE4-7E61-459D-B050-94E9DAAFAA71}|PRN222_Project_G5.csproj|c:\\users\\admin\\source\\repos\\prn222_project_g5-dev_trinhminhquan\\models\\enrolldatevalidation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A13D8DE4-7E61-459D-B050-94E9DAAFAA71}|PRN222_Project_G5.csproj|solutionrelative:models\\enrolldatevalidation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A13D8DE4-7E61-459D-B050-94E9DAAFAA71}|PRN222_Project_G5.csproj|c:\\users\\admin\\source\\repos\\prn222_project_g5-dev_trinhminhquan\\views\\course\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A13D8DE4-7E61-459D-B050-94E9DAAFAA71}|PRN222_Project_G5.csproj|solutionrelative:views\\course\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A13D8DE4-7E61-459D-B050-94E9DAAFAA71}|PRN222_Project_G5.csproj|c:\\users\\admin\\source\\repos\\prn222_project_g5-dev_trinhminhquan\\controllers\\coursecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A13D8DE4-7E61-459D-B050-94E9DAAFAA71}|PRN222_Project_G5.csproj|solutionrelative:controllers\\coursecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A13D8DE4-7E61-459D-B050-94E9DAAFAA71}|PRN222_Project_G5.csproj|c:\\users\\admin\\source\\repos\\prn222_project_g5-dev_trinhminhquan\\prn222_project_g5.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{A13D8DE4-7E61-459D-B050-94E9DAAFAA71}|PRN222_Project_G5.csproj|solutionrelative:prn222_project_g5.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A13D8DE4-7E61-459D-B050-94E9DAAFAA71}|PRN222_Project_G5.csproj|c:\\users\\admin\\source\\repos\\prn222_project_g5-dev_trinhminhquan\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A13D8DE4-7E61-459D-B050-94E9DAAFAA71}|PRN222_Project_G5.csproj|solutionrelative:views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A13D8DE4-7E61-459D-B050-94E9DAAFAA71}|PRN222_Project_G5.csproj|c:\\users\\admin\\source\\repos\\prn222_project_g5-dev_trinhminhquan\\views\\enroll\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A13D8DE4-7E61-459D-B050-94E9DAAFAA71}|PRN222_Project_G5.csproj|solutionrelative:views\\enroll\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A13D8DE4-7E61-459D-B050-94E9DAAFAA71}|PRN222_Project_G5.csproj|c:\\users\\admin\\source\\repos\\prn222_project_g5-dev_trinhminhquan\\models\\course.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A13D8DE4-7E61-459D-B050-94E9DAAFAA71}|PRN222_Project_G5.csproj|solutionrelative:models\\course.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A13D8DE4-7E61-459D-B050-94E9DAAFAA71}|PRN222_Project_G5.csproj|c:\\users\\admin\\source\\repos\\prn222_project_g5-dev_trinhminhquan\\views\\course\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A13D8DE4-7E61-459D-B050-94E9DAAFAA71}|PRN222_Project_G5.csproj|solutionrelative:views\\course\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A13D8DE4-7E61-459D-B050-94E9DAAFAA71}|PRN222_Project_G5.csproj|c:\\users\\admin\\source\\repos\\prn222_project_g5-dev_trinhminhquan\\models\\enrollment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A13D8DE4-7E61-459D-B050-94E9DAAFAA71}|PRN222_Project_G5.csproj|solutionrelative:models\\enrollment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A13D8DE4-7E61-459D-B050-94E9DAAFAA71}|PRN222_Project_G5.csproj|c:\\users\\admin\\source\\repos\\prn222_project_g5-dev_trinhminhquan\\models\\teacher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A13D8DE4-7E61-459D-B050-94E9DAAFAA71}|PRN222_Project_G5.csproj|solutionrelative:models\\teacher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A13D8DE4-7E61-459D-B050-94E9DAAFAA71}|PRN222_Project_G5.csproj|c:\\users\\admin\\source\\repos\\prn222_project_g5-dev_trinhminhquan\\views\\teacher\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A13D8DE4-7E61-459D-B050-94E9DAAFAA71}|PRN222_Project_G5.csproj|solutionrelative:views\\teacher\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A13D8DE4-7E61-459D-B050-94E9DAAFAA71}|PRN222_Project_G5.csproj|c:\\users\\admin\\source\\repos\\prn222_project_g5-dev_trinhminhquan\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A13D8DE4-7E61-459D-B050-94E9DAAFAA71}|PRN222_Project_G5.csproj|solutionrelative:models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A13D8DE4-7E61-459D-B050-94E9DAAFAA71}|PRN222_Project_G5.csproj|c:\\users\\admin\\source\\repos\\prn222_project_g5-dev_trinhminhquan\\views\\enroll\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A13D8DE4-7E61-459D-B050-94E9DAAFAA71}|PRN222_Project_G5.csproj|solutionrelative:views\\enroll\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A13D8DE4-7E61-459D-B050-94E9DAAFAA71}|PRN222_Project_G5.csproj|c:\\users\\admin\\source\\repos\\prn222_project_g5-dev_trinhminhquan\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A13D8DE4-7E61-459D-B050-94E9DAAFAA71}|PRN222_Project_G5.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A13D8DE4-7E61-459D-B050-94E9DAAFAA71}|PRN222_Project_G5.csproj|c:\\users\\admin\\source\\repos\\prn222_project_g5-dev_trinhminhquan\\views\\enroll\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A13D8DE4-7E61-459D-B050-94E9DAAFAA71}|PRN222_Project_G5.csproj|solutionrelative:views\\enroll\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A13D8DE4-7E61-459D-B050-94E9DAAFAA71}|PRN222_Project_G5.csproj|c:\\users\\admin\\source\\repos\\prn222_project_g5-dev_trinhminhquan\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A13D8DE4-7E61-459D-B050-94E9DAAFAA71}|PRN222_Project_G5.csproj|solutionrelative:controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A13D8DE4-7E61-459D-B050-94E9DAAFAA71}|PRN222_Project_G5.csproj|c:\\users\\admin\\source\\repos\\prn222_project_g5-dev_trinhminhquan\\views\\dashboard\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A13D8DE4-7E61-459D-B050-94E9DAAFAA71}|PRN222_Project_G5.csproj|solutionrelative:views\\dashboard\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A13D8DE4-7E61-459D-B050-94E9DAAFAA71}|PRN222_Project_G5.csproj|c:\\users\\admin\\source\\repos\\prn222_project_g5-dev_trinhminhquan\\views\\teacher\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A13D8DE4-7E61-459D-B050-94E9DAAFAA71}|PRN222_Project_G5.csproj|solutionrelative:views\\teacher\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A13D8DE4-7E61-459D-B050-94E9DAAFAA71}|PRN222_Project_G5.csproj|c:\\users\\admin\\source\\repos\\prn222_project_g5-dev_trinhminhquan\\views\\course\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A13D8DE4-7E61-459D-B050-94E9DAAFAA71}|PRN222_Project_G5.csproj|solutionrelative:views\\course\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A13D8DE4-7E61-459D-B050-94E9DAAFAA71}|PRN222_Project_G5.csproj|c:\\users\\admin\\source\\repos\\prn222_project_g5-dev_trinhminhquan\\views\\teacher\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A13D8DE4-7E61-459D-B050-94E9DAAFAA71}|PRN222_Project_G5.csproj|solutionrelative:views\\teacher\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 20,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Teacher_Allocation.cshtml",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\PRN222_Project_G5-dev_TrinhMinhQuan\\Views\\Course\\Teacher_Allocation.cshtml",
+              "RelativeDocumentMoniker": "Views\\Course\\Teacher_Allocation.cshtml",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\PRN222_Project_G5-dev_TrinhMinhQuan\\Views\\Course\\Teacher_Allocation.cshtml",
+              "RelativeToolTip": "Views\\Course\\Teacher_Allocation.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-24T15:58:28.269Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Student.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\PRN222_Project_G5-dev_TrinhMinhQuan\\Models\\Student.cs",
+              "RelativeDocumentMoniker": "Models\\Student.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\PRN222_Project_G5-dev_TrinhMinhQuan\\Models\\Student.cs",
+              "RelativeToolTip": "Models\\Student.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA8AAABGAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-24T16:23:21.906Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\PRN222_Project_G5-dev_TrinhMinhQuan\\Views\\Course\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Course\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\PRN222_Project_G5-dev_TrinhMinhQuan\\Views\\Course\\Index.cshtml",
+              "RelativeToolTip": "Views\\Course\\Index.cshtml",
+              "ViewState": "AgIAAJAAAAAAAAAAAAAAAAEAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-24T14:38:00.632Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\PRN222_Project_G5-dev_TrinhMinhQuan\\Views\\Course\\Create.cshtml",
+              "RelativeDocumentMoniker": "Views\\Course\\Create.cshtml",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\PRN222_Project_G5-dev_TrinhMinhQuan\\Views\\Course\\Create.cshtml",
+              "RelativeToolTip": "Views\\Course\\Create.cshtml",
+              "ViewState": "AgIAADkAAAAAAAAAAAAqwE0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-24T14:46:32.361Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "StudentController.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\PRN222_Project_G5-dev_TrinhMinhQuan\\Controllers\\StudentController.cs",
+              "RelativeDocumentMoniker": "Controllers\\StudentController.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\PRN222_Project_G5-dev_TrinhMinhQuan\\Controllers\\StudentController.cs",
+              "RelativeToolTip": "Controllers\\StudentController.cs",
+              "ViewState": "AQIAAHwAAAAAAAAAAAAwwAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-26T11:30:35.023Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "CourseController.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\PRN222_Project_G5-dev_TrinhMinhQuan\\Controllers\\CourseController.cs",
+              "RelativeDocumentMoniker": "Controllers\\CourseController.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\PRN222_Project_G5-dev_TrinhMinhQuan\\Controllers\\CourseController.cs",
+              "RelativeToolTip": "Controllers\\CourseController.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAADwvzgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-24T14:34:21.059Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "EnrollDateValidation.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\PRN222_Project_G5-dev_TrinhMinhQuan\\Models\\EnrollDateValidation.cs",
+              "RelativeDocumentMoniker": "Models\\EnrollDateValidation.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\PRN222_Project_G5-dev_TrinhMinhQuan\\Models\\EnrollDateValidation.cs",
+              "RelativeToolTip": "Models\\EnrollDateValidation.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-26T12:58:38.623Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\PRN222_Project_G5-dev_TrinhMinhQuan\\Views\\Student\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Student\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\PRN222_Project_G5-dev_TrinhMinhQuan\\Views\\Student\\Index.cshtml",
+              "RelativeToolTip": "Views\\Student\\Index.cshtml",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-26T17:54:08.728Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\PRN222_Project_G5-dev_TrinhMinhQuan\\Views\\Student\\Create.cshtml",
+              "RelativeDocumentMoniker": "Views\\Student\\Create.cshtml",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\PRN222_Project_G5-dev_TrinhMinhQuan\\Views\\Student\\Create.cshtml",
+              "RelativeToolTip": "Views\\Student\\Create.cshtml",
+              "ViewState": "AQIAABUAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-26T17:54:10.96Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "PRN222_Project_G5.csproj",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\PRN222_Project_G5-dev_TrinhMinhQuan\\PRN222_Project_G5.csproj",
+              "RelativeDocumentMoniker": "PRN222_Project_G5.csproj",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\PRN222_Project_G5-dev_TrinhMinhQuan\\PRN222_Project_G5.csproj",
+              "RelativeToolTip": "PRN222_Project_G5.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-26T10:15:28.045Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Enrollment.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\PRN222_Project_G5-dev_TrinhMinhQuan\\Models\\Enrollment.cs",
+              "RelativeDocumentMoniker": "Models\\Enrollment.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\PRN222_Project_G5-dev_TrinhMinhQuan\\Models\\Enrollment.cs",
+              "RelativeToolTip": "Models\\Enrollment.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAAwBcAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-26T10:37:40.375Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\PRN222_Project_G5-dev_TrinhMinhQuan\\Views\\Enroll\\Create.cshtml",
+              "RelativeDocumentMoniker": "Views\\Enroll\\Create.cshtml",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\PRN222_Project_G5-dev_TrinhMinhQuan\\Views\\Enroll\\Create.cshtml",
+              "RelativeToolTip": "Views\\Enroll\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-26T16:53:30.107Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\PRN222_Project_G5-dev_TrinhMinhQuan\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\PRN222_Project_G5-dev_TrinhMinhQuan\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACkAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-26T10:13:46.664Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Course.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\PRN222_Project_G5-dev_TrinhMinhQuan\\Models\\Course.cs",
+              "RelativeDocumentMoniker": "Models\\Course.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\PRN222_Project_G5-dev_TrinhMinhQuan\\Models\\Course.cs",
+              "RelativeToolTip": "Models\\Course.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-24T15:35:17.615Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\PRN222_Project_G5-dev_TrinhMinhQuan\\Views\\Teacher\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Views\\Teacher\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\PRN222_Project_G5-dev_TrinhMinhQuan\\Views\\Teacher\\Edit.cshtml",
+              "RelativeToolTip": "Views\\Teacher\\Edit.cshtml",
+              "ViewState": "AgIAABsAAAAAAAAAAAAMwBkAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-24T16:55:42.497Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\PRN222_Project_G5-dev_TrinhMinhQuan\\Views\\Enroll\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Enroll\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\PRN222_Project_G5-dev_TrinhMinhQuan\\Views\\Enroll\\Index.cshtml",
+              "RelativeToolTip": "Views\\Enroll\\Index.cshtml",
+              "ViewState": "AgIAAEsAAAAAAAAAAAAuwGYAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-24T15:33:15.975Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Teacher.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\PRN222_Project_G5-dev_TrinhMinhQuan\\Models\\Teacher.cs",
+              "RelativeDocumentMoniker": "Models\\Teacher.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\PRN222_Project_G5-dev_TrinhMinhQuan\\Models\\Teacher.cs",
+              "RelativeToolTip": "Models\\Teacher.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAIwBIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-24T15:14:38.848Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Prn222ProjectG5Context.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\PRN222_Project_G5-dev_TrinhMinhQuan\\Models\\Prn222ProjectG5Context.cs",
+              "RelativeDocumentMoniker": "Models\\Prn222ProjectG5Context.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\PRN222_Project_G5-dev_TrinhMinhQuan\\Models\\Prn222ProjectG5Context.cs",
+              "RelativeToolTip": "Models\\Prn222ProjectG5Context.cs",
+              "ViewState": "AQIAAAwAAAAAAAAAAAA7wBsAAAA3AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-26T12:52:56.799Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CompareDateAttribute.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\PRN222_Project_G5-dev_TrinhMinhQuan\\Models\\CompareDateAttribute.cs",
+              "RelativeDocumentMoniker": "Models\\CompareDateAttribute.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\PRN222_Project_G5-dev_TrinhMinhQuan\\Models\\CompareDateAttribute.cs",
+              "RelativeToolTip": "Models\\CompareDateAttribute.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-26T12:57:32.569Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\PRN222_Project_G5-dev_TrinhMinhQuan\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "Models\\ErrorViewModel.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\PRN222_Project_G5-dev_TrinhMinhQuan\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-26T12:59:17.248Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "EnrollController.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\PRN222_Project_G5-dev_TrinhMinhQuan\\Controllers\\EnrollController.cs",
+              "RelativeDocumentMoniker": "Controllers\\EnrollController.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\PRN222_Project_G5-dev_TrinhMinhQuan\\Controllers\\EnrollController.cs",
+              "RelativeToolTip": "Controllers\\EnrollController.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-24T15:26:45.661Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "TeacherController.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\PRN222_Project_G5-dev_TrinhMinhQuan\\Controllers\\TeacherController.cs",
+              "RelativeDocumentMoniker": "Controllers\\TeacherController.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\PRN222_Project_G5-dev_TrinhMinhQuan\\Controllers\\TeacherController.cs",
+              "RelativeToolTip": "Controllers\\TeacherController.cs",
+              "ViewState": "AQIAAGcAAAAAAAAAAAAwwAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-24T15:16:03.031Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\PRN222_Project_G5-dev_TrinhMinhQuan\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\PRN222_Project_G5-dev_TrinhMinhQuan\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-24T14:37:34.141Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\PRN222_Project_G5-dev_TrinhMinhQuan\\Views\\Enroll\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Views\\Enroll\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\PRN222_Project_G5-dev_TrinhMinhQuan\\Views\\Enroll\\Edit.cshtml",
+              "RelativeToolTip": "Views\\Enroll\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACoAAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-26T11:15:15.263Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "DashboardController.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\PRN222_Project_G5-dev_TrinhMinhQuan\\Controllers\\DashboardController.cs",
+              "RelativeDocumentMoniker": "Controllers\\DashboardController.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\PRN222_Project_G5-dev_TrinhMinhQuan\\Controllers\\DashboardController.cs",
+              "RelativeToolTip": "Controllers\\DashboardController.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAiwCYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-26T10:18:11.18Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\PRN222_Project_G5-dev_TrinhMinhQuan\\Views\\Teacher\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Teacher\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\PRN222_Project_G5-dev_TrinhMinhQuan\\Views\\Teacher\\Index.cshtml",
+              "RelativeToolTip": "Views\\Teacher\\Index.cshtml",
+              "ViewState": "AgIAACcAAAAAAAAAAAAcwDkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-24T15:19:56.274Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\PRN222_Project_G5-dev_TrinhMinhQuan\\Views\\Dashboard\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Dashboard\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\PRN222_Project_G5-dev_TrinhMinhQuan\\Views\\Dashboard\\Index.cshtml",
+              "RelativeToolTip": "Views\\Dashboard\\Index.cshtml",
+              "ViewState": "AgIAAGoAAAAAAAAAAAAqwIAAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-26T10:12:59.121Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\PRN222_Project_G5-dev_TrinhMinhQuan\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\PRN222_Project_G5-dev_TrinhMinhQuan\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Controllers\\HomeController.cs",
+              "ViewState": "AQIAAAoAAAAAAAAAAAAzwAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-24T14:37:41.457Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\PRN222_Project_G5-dev_TrinhMinhQuan\\Views\\Course\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Views\\Course\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\PRN222_Project_G5-dev_TrinhMinhQuan\\Views\\Course\\Edit.cshtml",
+              "RelativeToolTip": "Views\\Course\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADEAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-24T15:01:02.186Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\PRN222_Project_G5-dev_TrinhMinhQuan\\Views\\Teacher\\Create.cshtml",
+              "RelativeDocumentMoniker": "Views\\Teacher\\Create.cshtml",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\PRN222_Project_G5-dev_TrinhMinhQuan\\Views\\Teacher\\Create.cshtml",
+              "RelativeToolTip": "Views\\Teacher\\Create.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAIBJwCcAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-24T15:25:05.716Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

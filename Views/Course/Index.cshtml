@@ -1,0 +1,161 @@
+﻿@model X.PagedList.IPagedList<PRN222_Project_G5.Models.Course>
+@using X.PagedList.Mvc.Core
+
+
+@{
+    ViewData["Title"] = "Danh sách khóa học";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+@if (TempData["SuccessMessage"] != null)
+{
+    <div id="success-alert" class="alert alert-success alert-dismissible fade show" role="alert">
+        @TempData["SuccessMessage"]
+    </div>
+}
+
+<div class="container mt-4">
+    <div class="d-flex justify-content-between align-items-center mb-3">
+        <h2 class="text-primary">📘 Danh sách khóa học</h2>
+        <div class="d-flex gap-2">
+            <a asp-action="Create" class="btn btn-success">
+                Thêm khóa học
+            </a>
+            <a asp-action="Teacher_Allocation" class="btn btn-primary">
+                Phân bổ giáo viên
+            </a>
+        </div>
+    </div>
+
+
+    <!-- Thanh tìm kiếm -->
+    <form asp-action="Index" method="get" class="mb-3">
+        <div class="input-group">
+            <input type="text" name="search" class="form-control"
+                   placeholder="🔍 Tìm theo tên khóa học..." value="@ViewData["CurrentFilter"]" />
+            <select name="teacherId" class="form-select" onchange="this.form.submit()">
+                <option value="">-- Tất cả giáo viên --</option>
+                @foreach (var teacher in (SelectList)ViewBag.TeacherId)
+                {
+                    <option value="@teacher.Value" selected="@(teacher.Selected ? "selected" : null)">
+                        @teacher.Text
+                    </option>
+                }
+            </select>
+
+            <button type="submit" class="btn btn-primary">Tìm</button>
+            <a asp-action="Index" class="btn btn-outline-secondary">Tất cả</a>
+        </div>
+    </form>
+
+    <!-- Khung có scroll -->
+    <div style="max-height: 400px; overflow-y: auto;">
+        <table class="table table-hover table-bordered shadow-sm">
+            <thead class="table-dark text-center">
+                <tr>
+                    <th>Tên môn học</th>
+                    <th>Thời gian</th>
+                    <th>Ngày bắt đầu</th>
+                    <th>Ngày kết thúc</th>
+                    <th>Giáo viên</th>
+                    <th style="width:180px;">Thao tác</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var item in Model)
+                {
+                    <tr>
+                        <td>@Html.DisplayFor(modelItem => item.Course1)</td>
+                        <td>@Html.DisplayFor(modelItem => item.Duration) tháng</td>
+                        <td>@Html.DisplayFor(modelItem => item.StartDate)</td>
+                        <td>@Html.DisplayFor(modelItem => item.EndDate)</td>
+                        <td>
+                            @if (item.Teacher != null)
+                            {
+                                @item.Teacher.Name
+                            }
+                            else
+                            {
+                                <span class="text-muted">Chưa phân bổ</span>
+                            }
+                        </td>
+
+                        <td class="text-center">
+                            <a asp-action="Edit" asp-route-id="@item.CourseId" class="btn btn-sm btn-warning me-2">
+                                Sửa
+                            </a>
+                         <!--   <a asp-action="Details" asp-route-id="@item.CourseId" class="btn btn-sm btn-info me-2 text-white">
+                                Chi tiết
+                            </a> -->
+                            <form asp-action="Delete" asp-route-id="@item.CourseId" method="post" style="display:inline">
+                                <button type="submit" class="btn btn-sm btn-danger"
+                                        onclick="return confirm('Bạn có chắc muốn xóa?')">
+                                    Xóa
+                                </button>
+                            </form>
+                        </td>
+
+                    </tr>
+                }
+            </tbody>
+        </table>
+    </div>
+
+    <div class="d-flex justify-content-center mt-3">
+        @Html.PagedListPager(
+                 Model,
+                 page => Url.Action("Index", new
+                 {
+                     page,
+                     search = ViewData["CurrentFilter"],
+                     teacherId = Context.Request.Query["teacherId"]
+                 }),
+                 new PagedListRenderOptions
+        {
+            LiElementClasses = new[] { "page-item" },
+            PageClasses = new[] { "page-link" },
+            UlElementClasses = new[] { "pagination" }
+        }
+                 )
+    </div>
+
+</div>
+
+<style>
+    h2 {
+        font-weight: 600;
+    }
+
+    .table-hover tbody tr:hover {
+        background-color: #f2f6ff;
+    }
+
+    /* Thanh scroll đẹp hơn */
+    div[style*="overflow-y: auto"]::-webkit-scrollbar {
+        width: 8px;
+    }
+
+    div[style*="overflow-y: auto"]::-webkit-scrollbar-thumb {
+        background-color: #aaa;
+        border-radius: 4px;
+    }
+
+        div[style*="overflow-y: auto"]::-webkit-scrollbar-thumb:hover {
+            background-color: #888;
+        }
+</style>
+
+@section Scripts {
+    <script>
+        setTimeout(function () {
+            var alert = document.getElementById('success-alert');
+            if (alert) {
+                // Thêm class fade out
+                alert.classList.remove("show");
+                alert.classList.add("fade");
+                // Sau 500ms (thời gian fade) thì remove hẳn
+                setTimeout(() => alert.remove(), 500);
+            }
+        }, 2000); // 2s
+    </script>
+}

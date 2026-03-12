@@ -1,0 +1,175 @@
+﻿@model IEnumerable<PRN222_Project_G5.Models.Enrollment>
+
+@{
+    ViewData["Title"] = "Quản lý đăng ký";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<div class="container mt-5">
+    <h2 class="text-center text-primary mb-4">
+        📋 Quản lý đăng ký
+    </h2>
+
+    <!-- Form tìm kiếm -->
+    <div class="card shadow-sm mb-4 border-0">
+        <div class="card-body">
+            <form asp-action="Index" method="get" class="row g-3 align-items-end">
+                <!-- Ô tìm kiếm -->
+                <div class="col-md-4">
+                    <label class="form-label fw-bold">🔍 Tìm kiếm</label>
+                    <div class="input-group">
+                        <span class="input-group-text"><i class="bi bi-search"></i></span>
+                        <input type="text" name="search" class="form-control"
+                               placeholder="Tên học sinh, khóa học hoặc giảng viên"
+                               value="@ViewData["CurrentFilter"]" />
+                    </div>
+                </div>
+
+                <!-- Từ ngày -->
+                <div class="col-md-3">
+                    <label class="form-label fw-bold">🗓️ Từ ngày</label>
+                    <input type="date" name="startDate" class="form-control"
+                           value="@ViewData["StartDate"]" />
+                </div>
+
+                <!-- Đến ngày -->
+                <div class="col-md-3">
+                    <label class="form-label fw-bold">🗓️ Đến ngày</label>
+                    <input type="date" name="endDate" class="form-control"
+                           value="@ViewData["EndDate"]" />
+                </div>
+
+                <!-- Nút tìm kiếm -->
+                <div class="col-md-2 d-grid">
+                    <button type="submit" class="btn btn-primary">
+                        <i class="bi bi-funnel me-1"></i> Lọc
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Bảng danh sách -->
+    <div class="card shadow-lg border-0">
+        <div class="card-body p-0">
+            <table class="table table-hover table-striped mb-0 align-middle">
+                <thead class="table-primary">
+                    <tr>
+                        <th>
+                            <a asp-action="Index" asp-route-sortOrder="@ViewData["NameSortParam"]"
+                               asp-route-search="@ViewData["CurrentFilter"]"
+                               asp-route-startDate="@ViewData["StartDate"]"
+                               asp-route-endDate="@ViewData["EndDate"]"
+                               class="text-decoration-none text-dark">
+                                👨‍🎓 Học sinh
+                            </a>
+                        </th>
+                        <th>📚 Khóa học</th>
+                        <th>👩‍🏫 Giảng viên</th>
+                        <th>
+                            <a asp-action="Index" asp-route-sortOrder="@ViewData["DateSortParam"]"
+                               asp-route-search="@ViewData["CurrentFilter"]"
+                               asp-route-startDate="@ViewData["StartDate"]"
+                               asp-route-endDate="@ViewData["EndDate"]"
+                               class="text-decoration-none text-dark">
+                                🗓️ Ngày đăng ký
+                            </a>
+                        </th>
+                        <th class="text-center">⚙️ Thao tác</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @foreach (var item in Model)
+                    {
+                        <tr>
+                            <td>@item.Student?.StudentName</td>
+                            <td>@item.Course?.Course1</td>
+                            <td>@(item.Course?.Teacher?.Name ?? "N/A")</td>
+                            <td>@item.EnrollDate?.ToString("dd/MM/yyyy")</td>
+                            <td class="text-center">
+                                <a asp-action="Edit" asp-route-id="@item.Eid"
+                                   class="btn btn-sm btn-warning me-1">
+                                    Sửa
+                                </a>
+                                <form asp-action="Delete" asp-route-id="@item.Eid" method="post"
+                                      style="display:inline;"
+                                      onsubmit="return confirm('Bạn có chắc muốn xóa đăng ký này?');">
+                                    @Html.AntiForgeryToken()
+                                    <button type="submit" class="btn btn-sm btn-danger">Xóa</button>
+                                </form>
+                            </td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <!-- Phân trang -->
+    <div class="d-flex justify-content-center mt-4">
+        <nav>
+            <ul class="pagination pagination-sm">
+                @if ((int)ViewData["CurrentPage"] > 1)
+                {
+                    <li class="page-item">
+                        <a class="page-link"
+                           asp-action="Index"
+                           asp-route-page="@((int)ViewData["CurrentPage"] - 1)"
+                           asp-route-search="@ViewData["CurrentFilter"]"
+                           asp-route-startDate="@ViewData["StartDate"]"
+                           asp-route-endDate="@ViewData["EndDate"]"
+                           asp-route-sortOrder="@ViewData["CurrentSort"]">
+                            « Trước
+                        </a>
+                    </li>
+                }
+                @for (int i = 1; i <= (int)ViewData["TotalPages"]; i++)
+                {
+                    <li class="page-item @(i == (int)ViewData["CurrentPage"] ? "active" : "")">
+                        <a class="page-link"
+                           asp-action="Index"
+                           asp-route-page="@i"
+                           asp-route-search="@ViewData["CurrentFilter"]"
+                           asp-route-startDate="@ViewData["StartDate"]"
+                           asp-route-endDate="@ViewData["EndDate"]"
+                           asp-route-sortOrder="@ViewData["CurrentSort"]">@i</a>
+                    </li>
+                }
+                @if ((int)ViewData["CurrentPage"] < (int)ViewData["TotalPages"])
+                {
+                    <li class="page-item">
+                        <a class="page-link"
+                           asp-action="Index"
+                           asp-route-page="@((int)ViewData["CurrentPage"] + 1)"
+                           asp-route-search="@ViewData["CurrentFilter"]"
+                           asp-route-startDate="@ViewData["StartDate"]"
+                           asp-route-endDate="@ViewData["EndDate"]"
+                           asp-route-sortOrder="@ViewData["CurrentSort"]">
+                            Sau »
+                        </a>
+                    </li>
+                }
+            </ul>
+        </nav>
+    </div>
+
+    <!-- Nút thêm mới & Export -->
+    <div class="d-flex justify-content-between mt-4">
+        <a asp-action="Create" class="btn btn-success">
+            Thêm đăng ký mới
+        </a>
+        <a asp-action="ExportToExcel"
+           asp-route-search="@ViewData["CurrentFilter"]"
+           asp-route-startDate="@ViewData["StartDate"]"
+           asp-route-endDate="@ViewData["EndDate"]"
+           class="btn btn-outline-success">
+            📥 Xuất Excel
+        </a>
+    </div>
+</div>
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+}

@@ -1,0 +1,58 @@
+﻿@model PRN222_Project_G5.Models.Teacher
+
+@{
+    ViewData["Title"] = "Edit Teacher";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<div class="container mt-4">
+    <div class="card shadow-lg border-0 rounded-3">
+        <div class="card-header bg-primary text-white text-center">
+            <h4 class="mb-0">Chỉnh sửa thông tin</h4>
+        </div>
+        <div class="card-body">
+            <form asp-action="Edit">
+                <div asp-validation-summary="ModelOnly" class="text-danger mb-3"></div>
+                <input type="hidden" asp-for="TeacherId" />
+
+                <!-- Name -->
+                <div class="mb-3">
+                    <label asp-for="Name" class="form-label fw-bold">Tên giáo viên</label>
+                    <input asp-for="Name" class="form-control" placeholder="" />
+                    <span asp-validation-for="Name" class="text-danger"></span>
+                </div>
+
+                <!-- Course combobox -->
+                @* <div class="mb-3"> *@
+                @*     <label asp-for="TeacherId" class="form-label fw-bold">Môn học đảm nhiệm</label> *@
+                @*     <select asp-for="TeacherId" class="form-select" asp-items="ViewBag.CourseId"> *@
+                @*     </select> *@
+                @*     <span asp-validation-for="TeacherId" class="text-danger"></span> *@
+                @* </div> *@
+
+                <!-- Age -->
+                <div class="mb-3">
+                    <label asp-for="Age" class="form-label fw-bold">Tuổi</label>
+                    <input asp-for="Age" class="form-control" placeholder="Enter age" />
+                    <span asp-validation-for="Age" class="text-danger"></span>
+                </div>
+
+                <!-- Buttons -->
+                <div class="d-flex justify-content-between">
+                    <a asp-action="Index" class="btn btn-secondary">
+                        ⬅ Quay lại
+                    </a>
+                    <button type="submit" class="btn btn-success">
+                        💾 Lưu thay đổi
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+}

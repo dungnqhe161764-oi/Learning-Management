@@ -1,0 +1,49 @@
+﻿@model PRN222_Project_G5.Models.Teacher
+
+@{
+    ViewData["Title"] = "Create";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<div class="container mt-4">
+    <div class="card shadow-lg border-0 rounded-3">
+        <div class="card-header bg-primary text-white text-center fs-4 fw-bold">
+            Thêm Giáo Viên Mới
+        </div>
+        <div class="card-body">
+            <form asp-action="Create">
+                <div asp-validation-summary="ModelOnly" class="alert alert-danger"></div>
+
+                <!-- Name -->
+                <div class="mb-3">
+                    <label asp-for="Name" class="form-label fw-bold">Tên giáo viên</label>
+                    <input asp-for="Name" class="form-control" placeholder="Nhập tên giáo viên" />
+                    <span asp-validation-for="Name" class="text-danger"></span>
+                </div>
+
+                <!-- Age -->
+                <div class="mb-3">
+                    <label asp-for="Age" class="form-label fw-bold">Tuổi</label>
+                    <input asp-for="Age" class="form-control" placeholder="Nhập tuổi giáo viên" />
+                    <span asp-validation-for="Age" class="text-danger"></span>
+                </div>
+
+                <!-- Buttons -->
+                <div class="d-flex justify-content-between">
+                    <a asp-action="Index" class="btn btn-outline-secondary">
+                        ⬅ Quay lại
+                    </a>
+                    <button type="submit" class="btn btn-success px-4">
+                        💾 Lưu
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+}

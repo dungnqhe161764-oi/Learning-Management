@@ -1,0 +1,49 @@
+﻿@{
+    ViewData["Title"] = "Phân bổ giáo viên";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<div class="container mt-4">
+    <h2 class="text-primary">📌 Phân bổ giáo viên vào khóa học</h2>
+
+    <form asp-action="Teacher_Allocation" method="post" class="mt-3">
+        <div class="form-group mb-3">
+            <label for="TeacherId">Chọn Giáo Viên</label>
+            <select name="TeacherId" asp-items="ViewBag.TeacherId" class="form-control"></select>
+        </div>
+
+        <div class="form-group mb-3">
+            <label for="CourseId">Chọn Khóa Học</label>
+            <select name="CourseId" asp-items="ViewBag.CourseId" class="form-control"></select>
+        </div>
+
+        <button type="submit" class="btn btn-success">Lưu phân bổ</button>
+        <a asp-action="Index" class="btn btn-secondary">Hủy</a>
+    </form>
+</div>
+@if (ViewBag.Warning != null)
+{
+    <div class="modal fade show" id="warningModal" tabindex="-1" style="display:block; background:rgba(0,0,0,0.5);" role="dialog">
+        <div class="modal-dialog" role="document">
+            <div class="modal-content">
+                <div class="modal-header bg-warning">
+                    <h5 class="modal-title">⚠️ Cảnh báo</h5>
+                </div>
+                <div class="modal-body">
+                    <p>@ViewBag.Warning</p>
+                </div>
+                <div class="modal-footer">
+                    <form asp-action="Teacher_Allocation" method="post">
+                        <input type="hidden" name="TeacherId" value="@TempData["TeacherId"]" />
+                        <input type="hidden" name="CourseId" value="@TempData["CourseId"]" />
+                        <input type="hidden" name="confirm" value="true" />
+                        <button type="submit" class="btn btn-danger">Tiếp tục thay đổi</button>
+                    </form>
+                    <a asp-action="Teacher_Allocation" class="btn btn-secondary">Hủy</a>
+                </div>
+            </div>
+        </div>
+    </div>
+}
+
+

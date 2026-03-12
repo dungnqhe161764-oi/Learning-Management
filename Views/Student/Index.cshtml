@@ -1,0 +1,78 @@
+﻿@model IEnumerable<PRN222_Project_G5.Models.Student>
+
+@{
+    ViewData["Title"] = "Danh sách sinh viên";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<div class="container mt-4">
+    <div class="d-flex justify-content-between align-items-center mb-3">
+        <h2 class="text-primary">📚 Danh sách học sinh</h2>
+        <a asp-action="Create" class="btn btn-success">
+            Thêm học sinh
+        </a>
+    </div>
+
+    <!-- Thanh tìm kiếm -->
+    <form asp-action="Index" method="get" class="mb-3">
+        <div class="input-group">
+            <input type="text" name="search" class="form-control" placeholder="🔍 Tìm theo tên hoặc số điện thoại..." value="@ViewData["CurrentFilter"]" />
+            <button type="submit" class="btn btn-primary">Tìm</button>
+            <a asp-action="Index" class="btn btn-outline-secondary">Tất cả</a>
+        </div>
+    </form>
+
+    <!-- Bảng cuộn trong khung -->
+    <div style="max-height: 400px; overflow-y: auto;">
+        <table class="table table-hover table-bordered shadow-sm rounded">
+            <thead class="table-dark text-center sticky-top">
+                <tr>
+                    <th>Tên học sinh</th>
+                    <th>Email</th>
+                    <th>Số Điện Thoại</th>
+                    <th style="width:180px;">Thao tác</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var item in Model)
+                {
+                    <tr>
+                        <td>@Html.DisplayFor(modelItem => item.StudentName)</td>
+                        <td>@Html.DisplayFor(modelItem => item.Email)</td>
+                        <td>@Html.DisplayFor(modelItem => item.Phone)</td>
+                        <td class="text-center">
+                            <a asp-action="Edit" asp-route-id="@item.StudentId" class="btn btn-sm btn-warning">Sửa</a>
+                            <form asp-action="Delete" asp-route-id="@item.StudentId" method="post" style="display:inline">
+                                <button type="submit" class="btn btn-sm btn-danger" onclick="return confirm('Bạn có chắc muốn xóa?')">Xóa</button>
+                            </form>
+                        </td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    </div>
+</div>
+
+<style>
+    h2 {
+        font-weight: 600;
+    }
+
+    .table {
+        background-color: #fff;
+    }
+
+    .table-hover tbody tr:hover {
+        background-color: #f2f6ff;
+    }
+
+    /* Cố định header khi cuộn */
+    .table thead th {
+        position: sticky;
+        top: 0;
+        background-color: #212529; /* màu nền header */
+        color: #fff;
+        z-index: 2;
+    }
+</style>
+

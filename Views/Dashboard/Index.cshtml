@@ -1,0 +1,132 @@
+﻿@model PRN222_Project_G5.ViewModels.DashboardViewModel;
+
+@{
+    ViewData["Title"] = "Dashboard";
+}
+
+<h1>Dashboard</h1>
+
+<div class="row">
+    <div class="col-md-3">
+        <div class="card text-white bg-primary mb-3">
+            <div class="card-header">Tổng số Sinh viên</div>
+            <div class="card-body">
+                <h5 class="card-title">@Model.TotalStudents</h5>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-3">
+        <div class="card text-white bg-success mb-3">
+            <div class="card-header">Tổng số Khóa học</div>
+            <div class="card-body">
+                <h5 class="card-title">@Model.TotalCourses</h5>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-3">
+        <div class="card text-white bg-info mb-3">
+            <div class="card-header">Tổng số Giáo viên</div>
+            <div class="card-body">
+                <h5 class="card-title">@Model.TotalTeachers</h5>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-3">
+        <div class="card text-white bg-warning mb-3">
+            <div class="card-header">Tổng số lượt đăng ký</div>
+            <div class="card-body">
+                <h5 class="card-title">@Model.TotalEnrollments</h5>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="row">
+    <div class="col-md-6">
+        <div class="card">
+            <div class="card-header">
+                Các khóa học phổ biến nhất
+            </div>
+            <div class="card-body">
+                <canvas id="topCoursesChart"></canvas>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-6">
+        <div class="card">
+            <div class="card-header">
+                Lượt đăng ký mới theo tháng
+            </div>
+            <div class="card-body">
+                <canvas id="studentsPerMonthChart"></canvas>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <script>
+        // Lấy dữ liệu cho biểu đồ Top Courses
+        const topCourses = @Html.Raw(Json.Serialize(Model.TopCourses));
+        const topCoursesLabels = Object.keys(topCourses);
+        const topCoursesData = Object.values(topCourses);
+
+        const ctx1 = document.getElementById('topCoursesChart').getContext('2d');
+        new Chart(ctx1, {
+            type: 'bar',
+            data: {
+                labels: topCoursesLabels,
+                datasets: [{
+                    label: 'Số lượt đăng ký',
+                    data: topCoursesData,
+                    backgroundColor: 'rgba(54, 162, 235, 0.5)',
+                    borderColor: 'rgba(54, 162, 235, 1)',
+                    borderWidth: 1
+                }]
+            },
+            options: {
+                responsive: true,
+                scales: {
+                    y: {
+                        beginAtZero: true,
+                        ticks: {
+                            stepSize: 1
+                        }
+                    }
+                }
+            }
+        });
+
+        // Lấy dữ liệu cho biểu đồ Students Per Month
+        const studentsPerMonth = @Html.Raw(Json.Serialize(Model.StudentsPerMonth));
+        const studentsPerMonthLabels = Object.keys(studentsPerMonth);
+        const studentsPerMonthData = Object.values(studentsPerMonth);
+
+        const ctx2 = document.getElementById('studentsPerMonthChart').getContext('2d');
+        new Chart(ctx2, {
+            type: 'line',
+            data: {
+                labels: studentsPerMonthLabels,
+                datasets: [{
+                    label: 'Lượt đăng ký mới',
+                    data: studentsPerMonthData,
+                    borderColor: 'rgba(75, 192, 192, 1)',
+                    backgroundColor: 'rgba(75, 192, 192, 0.2)',
+                    borderWidth: 2,
+                    fill: true
+                }]
+            },
+            options: {
+                responsive: true,
+                scales: {
+                    y: {
+                        beginAtZero: true,
+                        ticks: {
+                            stepSize: 1
+                        }
+                    }
+                }
+            }
+        });
+    </script>
+}

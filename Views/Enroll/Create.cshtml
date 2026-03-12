@@ -1,0 +1,80 @@
+﻿@model PRN222_Project_G5.Models.Enrollment
+
+@{
+    ViewData["Title"] = "Tạo đăng ký";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<div class="container mt-4">
+    <h2 class="text-center text-primary mb-4">📌 Tạo mới đăng ký</h2>
+
+    <div class="row justify-content-center">
+        <div class="col-md-6">
+            <div class="card shadow-lg rounded-3">
+                <div class="card-body">
+                    <form asp-action="Create">
+                        <div asp-validation-summary="ModelOnly" class="text-danger mb-3"></div>
+
+                        <!-- Chọn học sinh -->
+                        <div class="mb-3">
+                            <label asp-for="StudentId" class="form-label fw-bold">👨‍🎓 Học sinh</label>
+                            <select asp-for="StudentId" class="form-select" asp-items="ViewBag.StudentId" id="studentSelect">
+                                <option value="">-- Chọn học sinh --</option>
+                            </select>
+                            <span asp-validation-for="StudentId" class="text-danger"></span>
+                        </div>
+
+                        <!-- Chọn khóa học -->
+                        <div class="mb-3">
+                            <label asp-for="CourseId" class="form-label fw-bold">📚 Khóa học</label>
+                            <select asp-for="CourseId" class="form-select" asp-items="ViewBag.CourseId" id="courseSelect">
+                                <option value="">-- Chọn khóa học --</option>
+                            </select>
+                            <span asp-validation-for="CourseId" class="text-danger"></span>
+                        </div>
+
+                        <!-- Ngày đăng ký -->
+                        <div class="mb-3">
+                            <label asp-for="EnrollDate" class="form-label fw-bold">🗓️ Ngày đăng ký</label>
+                            <input asp-for="EnrollDate" type="date" class="form-control" />
+                            <span asp-validation-for="EnrollDate" class="text-danger"></span>
+                        </div>
+
+                        <!-- Submit -->
+                        <div class="d-flex justify-content-between">
+                            <a asp-action="Index" class="btn btn-outline-secondary">
+                                ⬅ Quay lại
+                            </a>
+                            <button type="submit" class="btn btn-primary">
+                                ✅ Lưu
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+
+    <!-- Bật Select2 cho cả 2 dropdown -->
+    <script>
+        $(document).ready(function () {
+            $("#studentSelect").select2({
+                placeholder: "-- Chọn học sinh --",
+                allowClear: true,
+                width: '100%'
+            });
+
+            $("#courseSelect").select2({
+                placeholder: "-- Chọn khóa học --",
+                allowClear: true,
+                width: '100%'
+            });
+        });
+    </script>
+}

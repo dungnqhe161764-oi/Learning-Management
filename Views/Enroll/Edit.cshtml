@@ -1,0 +1,62 @@
+﻿@model PRN222_Project_G5.Models.Enrollment
+
+@{
+    ViewData["Title"] = "Chỉnh sửa đăng ký";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<div class="container mt-4">
+    <h2 class="text-center text-warning mb-4">✏️ Chỉnh sửa đăng ký</h2>
+
+    <div class="row justify-content-center">
+        <div class="col-md-6">
+            <div class="card shadow-lg rounded-3">
+                <div class="card-body">
+                    <form asp-action="Edit">
+                        <div asp-validation-summary="ModelOnly" class="text-danger mb-3"></div>
+                        <input type="hidden" asp-for="Eid" />
+
+                        <!-- Học sinh -->
+                        <div class="mb-3">
+                            <label asp-for="StudentId" class="form-label fw-bold">👨‍🎓 Học sinh</label>
+                            <select asp-for="StudentId" class="form-select" asp-items="ViewBag.StudentId">
+                            </select>
+                            <span asp-validation-for="StudentId" class="text-danger"></span>
+                        </div>
+
+                        <!-- Khóa học -->
+                        <div class="mb-3">
+                            <label asp-for="CourseId" class="form-label fw-bold">📚 Khóa học</label>
+                            <select asp-for="CourseId" class="form-select" asp-items="ViewBag.CourseId">
+                            </select>
+                            <span asp-validation-for="CourseId" class="text-danger"></span>
+                        </div>
+
+                        <!-- Ngày đăng ký -->
+                        <div class="mb-3">
+                            <label asp-for="EnrollDate" class="form-label fw-bold">🗓️ Ngày đăng ký</label>
+                            <input asp-for="EnrollDate" type="date" class="form-control" />
+                            <span asp-validation-for="EnrollDate" class="text-danger"></span>
+                        </div>
+
+                        <!-- Buttons -->
+                        <div class="d-flex justify-content-between">
+                            <a asp-action="Index" class="btn btn-outline-secondary">
+                                ⬅ Quay lại
+                            </a>
+                            <button type="submit" class="btn btn-warning">
+                                💾 Lưu thay đổi
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+}
